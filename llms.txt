@@ -1,0 +1,18 @@
+# Playa Vista Insurance Services
+
+> PVIS (Playa Vista Insurance Services, Inc.) is a Los Angeles employee benefits broker, founded in 2012, helping employers nationwide with benefits strategy, renewals, compliance, HR support and technology. Call 800-834-2310 or email TeamPVIS@playavistains.com. California Insurance License 0D53550.
+
+## Pages
+
+- [Home](https://playavistains.com/): Overview of PVIS services and how we work with employers.
+- [About](https://playavistains.com/about.html): Our history since 2012, leadership and team.
+- [Who We Serve](https://playavistains.com/who-we-serve.html): Small businesses, growing companies and established employers, and the HR teams, owners and executives who run them.
+- [Benefits Consulting](https://playavistains.com/benefits-consulting.html): Benefits strategy, administration, open enrollment, compliance, HR support and benefits technology.
+- [Insurance](https://playavistains.com/insurance.html): Medical, dental, vision, life, disability, voluntary and executive benefits.
+- [The PVIS Experience](https://playavistains.com/experience.html): Our year-round cycle: listen, strategize, evaluate, implement, support, review.
+- [Resources and FAQ](https://playavistains.com/resources.html): Answers to common employer questions about renewals, open enrollment, compliance, changing brokers and benefits technology.
+- [Contact](https://playavistains.com/contact.html): Phone, email and a contact form.
+
+## Optional
+
+- [Privacy Policy](https://playavistains.com/privacy.html): How we handle information shared through this website.

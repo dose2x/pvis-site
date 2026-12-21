@@ -330,7 +330,7 @@ main:focus { outline: none; }
 .footer-brand img { width: 150px; margin-bottom: 14px; }
 .footer-brand p { color: var(--muted); max-width: 300px; }
 .footer-col { display: flex; flex-direction: column; gap: 10px; }
-.footer-col h4 { margin: 0 0 8px; font-family: var(--label); font-weight: 600; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--sky-deep); }
+.footer-col h2 { margin: 0 0 8px; line-height: 1.4; font-family: var(--label); font-weight: 600; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--sky-deep); }
 .footer-col a, .footer-col span { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
 .footer-col a:hover { color: var(--sky-deep); }
 .footer-col [data-lucide], .footer-col svg { color: var(--sky-deep); }
